@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi there, I'm Aniket Mishra 👋
 
-<!--
-**aniketmishra28/aniketmishra28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BTech AIML Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing BTech in Artificial Intelligence and Machine Learning.
+
+I'm at the beginning of my coding journey and excited to learn, build projects, and improve my programming skills.
+
+🎯 Currently Learning
+
+- Python Programming
+- Artificial Intelligence
+- Machine Learning
+- Software Development
+
+📚 Education
+
+- BTech – Artificial Intelligence & Machine Learning
+
+🚀 My Goals
+
+- Build strong programming fundamentals.
+- Develop real-world projects.
+- Explore AI and Machine Learning.
+- Contribute to the developer community.
+
+📫 Connect With Me
+
+- GitHub: "@aniketmishra28" (https://github.com/aniketmishra28)
+
+---
+
+⭐ Thanks for visiting my profile!
